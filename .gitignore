@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.idea/
+.venv/
+.env
+design.md
+plan.md
+
+issues/
+vector_store/
+data/papers/
+interview/
+models/
+.DS_Store
+sh-thd-*
